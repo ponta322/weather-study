@@ -1,0 +1,175 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+body {
+  background-color: #1a1d21;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+  color: #f0f6fc;
+}
+
+/* メインカード */
+.card {
+  width: 100%;
+  max-width: 420px;
+  background-color: #16181d;
+  border-radius: 28px;
+  padding: 36px 24px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.45);
+  border: 1px solid #23272f;
+}
+
+/* ヘッダー部分 */
+.header {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.title-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  color: #ffffff;
+}
+
+.sun-icon {
+  width: 26px;
+  height: 26px;
+  stroke: #ffffff;
+}
+
+h1 {
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.subtitle {
+  font-size: 13px;
+  color: #7d8590;
+  margin-top: 8px;
+}
+
+/* 検索フォーム */
+.search-box {
+  background: transparent;
+  padding: 0;
+  margin-bottom: 24px;
+}
+
+#city-input {
+  width: 100%;
+  padding: 12px 16px;
+  font-size: 15px;
+  color: #f0f6fc;
+  background-color: #21262d;
+  border: 1px solid #30363d;
+  border-radius: 10px;
+  outline: none;
+  margin-bottom: 12px;
+  transition: border-color 0.2s, background-color 0.2s;
+}
+
+#city-input:focus {
+  border-color: #388bfd;
+  background-color: #262c36;
+}
+
+#city-input::placeholder {
+  color: #6e7681;
+}
+
+#search-btn {
+  background-color: #1f375a;
+  color: #79c0ff;
+  border: 1px solid #2d4f7c;
+  padding: 8px 18px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+#search-btn:hover {
+  background-color: #274775;
+  color: #a5d6ff;
+}
+
+/* 天気結果表示エリア */
+.weather-display {
+  background-color: #1f2329;
+  border-radius: 20px;
+  padding: 28px 20px;
+  text-align: center;
+  border: 1px solid #282e37;
+}
+
+#display-city {
+  font-size: 22px;
+  font-weight: 600;
+  color: #ffffff;
+  margin-bottom: 16px;
+}
+
+/* 気温とアイコン */
+.temp-section {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.weather-img {
+  width: 56px;
+  height: 56px;
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.3));
+}
+
+.temp-value {
+  font-size: 40px;
+  font-weight: 400;
+  color: #ffffff;
+}
+
+.condition-text {
+  font-size: 15px;
+  color: #8b949e;
+  margin-bottom: 24px;
+}
+
+/* 詳細情報（湿度・風速・気圧） */
+.details-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border-top: 1px solid #2d333b;
+  padding-top: 18px;
+  gap: 12px;
+}
+
+.detail-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.detail-label {
+  font-size: 12px;
+  color: #7d8590;
+  margin-bottom: 6px;
+}
+
+.detail-val {
+  font-size: 14px;
+  font-weight: 600;
+  color: #e6edf3;
+}

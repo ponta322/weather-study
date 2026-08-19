@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>天気予報</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- axios をCDNから読み込み -->
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+</head>
+<body>
+  <div class="card">
+    <div class="header">
+      <div class="title-container">
+        <svg class="sun-icon" viewBox="0 0 24 24" fill="currentColor">
+          <circle cx="12" cy="12" r="4"/>
+          <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+        <h1>天気予報</h1>
+      </div>
+      <p class="subtitle">地域を入力してください（ローマ字）</p>
+    </div>
+
+    <form id="weather-form" class="search-box">
+      <input type="text" id="city-input" placeholder="Tokyo" value="Tokyo" required>
+      <button type="submit" id="search-btn">天気を取得</button>
+    </form>
+
+    <!-- 天気情報表示エリア -->
+    <div id="weather-result" class="weather-display">
+      <h2 id="display-city">--</h2>
+      
+      <div class="temp-section">
+        <img id="weather-icon" src="" alt="weather icon" class="weather-img">
+        <span class="temp-value" id="display-temp">--°C</span>
+      </div>
+
+      <div class="condition-text" id="display-condition">--</div>
+
+      <div class="details-grid">
+        <div class="detail-item">
+          <span class="detail-label">湿度</span>
+          <span class="detail-val" id="display-humidity">--%</span>
+        </div>
+        <div class="detail-item">
+          <span class="detail-label">風速</span>
+          <span class="detail-val" id="display-wind">-- m/s</span>
+        </div>
+        <div class="detail-item">
+          <span class="detail-label">気圧</span>
+          <span class="detail-val" id="display-pressure">-- hPa</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
